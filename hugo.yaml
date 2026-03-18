@@ -1,0 +1,34 @@
+baseURL: https://niche-ergonomic-home-office-chairs.vercel.app/
+languageCode: en-us
+title: Ergonomic Home Office Chairs
+theme: ''
+params:
+  description: Reviews and comparisons of ergonomic chairs for remote workers
+  tagline: Your Guide to the Best Ergonomic Home Office Chairs
+  adsense_pub_id: ''
+  adsense_slot_header: ''
+  adsense_slot_in_article: ''
+  adsense_slot_sidebar: ''
+menus:
+  main:
+  - name: Home
+    url: /
+    weight: 1
+  - name: Articles
+    url: /posts/
+    weight: 2
+  - name: About
+    url: /about/
+    weight: 3
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+outputs:
+  home:
+  - HTML
+  - RSS
+enableRobotsTXT: true
